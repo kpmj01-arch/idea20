@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현수 ♥ 현아 결혼합니다</title>
+<meta name="description" content="2026년 12월 3일 목요일 오후 1시, 노비아갈라웨딩에서 현수와 현아가 결혼합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&display=swap">
+<style>
+:root {
+  --bg: #FAF6EF;
+  --ink: #3B3632;
+  --accent: #91AE6E;
+  --accent-deep: #5A7540;
+  --line: rgba(145, 174, 110, .4);
+  --serif: "Nanum Myeongjo", "Noto Serif KR", serif;
+  --sans: "Pretendard", -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --pad-y: 64px;
+  --body: 16px;
+  --h2: 28px;
+}
+@media (min-width: 900px) {
+  :root { --pad-y: 96px; --body: 18px; --h2: 40px; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: var(--body)/1.7 var(--sans);
+  overflow-x: hidden; word-break: keep-all; overflow-wrap: anywhere;
+}
+img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 900px) { .wrap { padding: 0 32px; } }
+section { padding: var(--pad-y) 0; border-top: 1px solid var(--line); }
+section:first-of-type { border-top: 0; }
+.eyebrow { font-size: 13px; letter-spacing: .28em; color: var(--accent-deep); text-transform: uppercase; text-align: center; }
+h2 { font: 700 var(--h2)/1.3 var(--serif); text-align: center; margin: 6px 0 36px; }
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 22px; border-radius: 12px;
+  font: 600 16px var(--sans); text-decoration: none; cursor: pointer;
+  border: 1.5px solid var(--accent); transition: background .2s, color .2s;
+}
+.btn.fill { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+.btn.fill:hover, .btn.fill:active { background: #4A6334; border-color: #4A6334; }
+.btn.line { background: transparent; color: var(--accent-deep); }
+.btn.line:hover, .btn.line:active { background: rgba(145,174,110,.18); }
+.btn:focus-visible, .thumb:focus-visible, .lb button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* hero */
+.hero .grid { display: grid; gap: 28px; align-items: center; }
+.hero figure { margin: 0; }
+.hero img { width: auto; height: auto; max-width: 100%; max-height: min(80vh, 780px); border-radius: 16px; border: 1px solid var(--line); margin: 0 auto; }
+.hero .txt { text-align: center; }
+.hero .names { font: 700 clamp(32px, 7vw, 52px)/1.3 var(--serif); margin: 8px 0 14px; }
+.hero .names span { color: var(--accent-deep); font-weight: 400; }
+.hero .when { font-size: calc(var(--body) + 2px); }
+.hero .where { color: #6b645d; }
+@media (min-width: 900px) {
+  .hero .grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+  .hero .txt { text-align: left; }
+}
+
+/* greeting */
+.greet .box { max-width: 640px; margin: 0 auto; text-align: center; }
+.greet p + p { margin-top: 1em; }
+.greet .family { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+.greet .family b { font-family: var(--serif); }
+@media (min-width: 900px) {
+  .greet .box { max-width: 720px; }
+}
+
+/* video */
+.stage { position: relative; aspect-ratio: 16/9; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; max-width: 900px; margin: 0 auto; }
+.stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 1s ease; }
+.stage img.on { opacity: 1; }
+.cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px; background: rgba(40,36,32,.62); color: #fff; text-align: center; font-size: clamp(14px, 2.6vw, 18px); line-height: 1.5; min-height: 52px; }
+.play { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; border: 0; background: rgba(90,117,64,.92); color: #fff; font-size: 30px; cursor: pointer; display: grid; place-items: center; padding-left: 5px; }
+.play[hidden] { display: none; }
+.bar { height: 4px; background: var(--line); max-width: 900px; margin: 10px auto 0; border-radius: 2px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent-deep); }
+.vctl { max-width: 900px; margin: 14px auto 0; display: flex; justify-content: center; gap: 12px; }
+
+/* gallery */
+.gal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 600px) { .gal { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
+@media (min-width: 900px) { .gal { grid-template-columns: repeat(4, 1fr); } }
+.thumb { padding: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #fff; cursor: zoom-in; aspect-ratio: 3/4; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform .4s; }
+.thumb:hover img { transform: scale(1.03); }
+.lb { position: fixed; inset: 0; background: rgba(30,27,24,.92); z-index: 50; display: none; align-items: center; justify-content: center; }
+.lb.open { display: flex; }
+.lb img { max-width: 92vw; max-height: 84vh; object-fit: contain; border-radius: 8px; }
+.lb button { position: absolute; width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(250,246,239,.92); color: var(--ink); font-size: 24px; cursor: pointer; }
+.lb .x { top: 14px; right: 14px; }
+.lb .pv { left: 12px; top: 50%; transform: translateY(-50%); }
+.lb .nx { right: 12px; top: 50%; transform: translateY(-50%); }
+.lb .no { position: absolute; bottom: 18px; color: #fff; font-size: 14px; }
+
+/* info cards */
+.cards { display: grid; gap: 20px; max-width: 900px; margin: 0 auto; }
+@media (min-width: 700px) { .cards.two { grid-template-columns: 1fr 1fr; } }
+.card { border: 1px solid var(--line); border-radius: 16px; padding: 28px 22px; text-align: center; background: rgba(255,255,255,.4); }
+.card h3 { font: 700 22px var(--serif); margin-bottom: 4px; }
+.card .sub { color: #6b645d; margin-bottom: 18px; }
+.card .btns { justify-content: center; }
+.place { max-width: 900px; margin: 0 auto; display: grid; gap: 24px; align-items: center; }
+.place .name { font: 700 clamp(24px, 4vw, 32px)/1.3 var(--serif); }
+.place .addr { color: #6b645d; margin: 6px 0 18px; }
+@media (min-width: 900px) { .place { grid-template-columns: 1fr 1fr; gap: 48px; } }
+.copied { min-height: 1.7em; font-size: 14px; color: var(--accent-deep); margin-top: 8px; }
+.transit { max-width: 900px; margin: 40px auto 0; display: grid; gap: 16px; }
+@media (min-width: 700px) { .transit { grid-template-columns: repeat(3, 1fr); } }
+.tcard { border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; background: rgba(255,255,255,.4); }
+.tcard h3 { font: 700 18px var(--serif); margin-bottom: 8px; color: var(--accent-deep); }
+.tcard p { font-size: 15px; line-height: 1.7; }
+.tnote { max-width: 900px; margin: 16px auto 0; text-align: center; font-size: 13px; color: #8a837c; }
+
+/* calendar */
+.cal { max-width: 900px; margin: 0 auto; display: grid; gap: 28px; align-items: center; }
+.mini { width: 100%; max-width: 340px; margin: 0 auto; border: 1px solid var(--line); border-radius: 16px; padding: 18px; background: rgba(255,255,255,.4); }
+.mini .t { text-align: center; font: 700 18px var(--serif); margin-bottom: 10px; }
+.mini .g { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; gap: 4px 0; font-size: 14px; }
+.mini .g b { font-weight: 500; color: #8a837c; font-size: 12px; }
+.mini .g span { padding: 6px 0; }
+.mini .g .d { position: relative; z-index: 0; color: #fff; font-weight: 700; }
+.mini .g .d::before { content: ""; position: absolute; inset: -2px 0 0; z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23FF671A' d='M12 21.5S3 15.8 3 9.6A4.9 4.9 0 0 1 12 7a4.9 4.9 0 0 1 9 2.6c0 6.200-9 11.900-9 11.900z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.cal .info { text-align: center; }
+.cal .info p { margin-bottom: 18px; }
+.cal .btns { justify-content: center; }
+@media (min-width: 900px) { .cal { grid-template-columns: 1fr 1fr; gap: 56px; } .cal .info { text-align: left; } .cal .btns { justify-content: flex-start; } }
+
+
+/* share */
+.share { max-width: 900px; margin: 0 auto; display: grid; gap: 28px; align-items: center; justify-items: center; }
+.qr { width: 200px; height: 200px; padding: 12px; background: #fff; border: 1px solid var(--line); border-radius: 16px; display: grid; place-items: center; }
+.qr svg { width: 100%; height: 100%; display: block; }
+.share .info { text-align: center; }
+.share .info p { margin-bottom: 14px; }
+.share .btns { justify-content: center; }
+.share .url { display: block; margin: 0 auto 16px; max-width: 100%; font-size: 14px; color: #6b645d; user-select: all; overflow-wrap: anywhere; }
+.share .copied { text-align: center; }
+@media (min-width: 900px) { .share { grid-template-columns: auto 1fr; gap: 56px; justify-items: start; } .share .info { text-align: left; } .share .btns { justify-content: flex-start; } .share .copied { text-align: left; } }
+
+footer { padding: 48px 16px 64px; text-align: center; color: #8a837c; font-size: 14px; border-top: 1px solid var(--line); }
+footer .serif { font: 700 18px var(--serif); color: var(--ink); margin-bottom: 4px; }
+
+/* reveal */
+.js .rv { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.js .rv.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .rv { opacity: 1; transform: none; transition: none; }
+  .stage img, .thumb img { transition: none; }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- 1. 대표 사진 (다른 사진으로 바꾸려면 아래 HERO_PHOTO 값만 바꾸세요) -->
+<section class="hero" id="top">
+  <div class="wrap grid">
+    <figure class="rv"><img id="heroImg" src="image/01.png" alt="신랑 현수의 사진" width="1024" height="1536"></figure>
+    <div class="txt rv">
+      <p class="eyebrow" style="text-align:inherit">WEDDING INVITATION</p>
+      <h1 class="names">현수 <span>♥</span> 현아</h1>
+      <p class="when">2026년 12월 3일 목요일 오후 1시</p>
+      <p class="where">노비아갈라웨딩 · 대구 동구</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 인사말 -->
+<section class="greet" id="greeting">
+  <div class="wrap rv">
+    <p class="eyebrow">GREETING</p>
+    <h2>인사말</h2>
+    <div class="box">
+      <p>여러분들을 모시고<br>결혼식을 하려고 합니다.</p>
+      <p>귀한 걸음 하시어 두 사람의 새로운 시작을<br>따뜻한 마음으로 축복해 주시면 감사하겠습니다.</p>
+      <p class="family"><b>영철 · 영아</b>의 아들 <b>현수</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 동영상 -->
+<section id="video">
+  <div class="wrap rv">
+    <p class="eyebrow">OUR STORY</p>
+    <h2>우리의 이야기</h2>
+    <div class="stage" id="stage" aria-label="사진 슬라이드쇼 영상">
+      <div class="cap" id="cap" aria-live="polite">재생 버튼을 눌러 주세요 (음악이 함께 나옵니다)</div>
+      <button class="play" id="playBig" aria-label="영상 재생">▶</button>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+    <div class="vctl">
+      <button class="btn line" id="toggle" type="button" hidden>일시정지</button>
+      <button class="btn line" id="mute" type="button" hidden>음악 끄기</button>
+    </div>
+    <audio id="bgm" src="audio/bgm.wav" preload="none"></audio>
+  </div>
+</section>
+
+<!-- 4. 갤러리 -->
+<section id="gallery">
+  <div class="wrap rv">
+    <p class="eyebrow">GALLERY</p>
+    <h2>갤러리</h2>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="x" id="lbX" aria-label="닫기">✕</button>
+  <button class="pv" id="lbP" aria-label="이전 사진">‹</button>
+  <img id="lbImg" alt="">
+  <button class="nx" id="lbN" aria-label="다음 사진">›</button>
+  <span class="no" id="lbNo"></span>
+</div>
+
+<!-- 5. 오시는 길 -->
+<section id="location">
+  <div class="wrap rv">
+    <p class="eyebrow">LOCATION</p>
+    <h2>오시는 길</h2>
+    <div class="place">
+      <div>
+        <p class="name">노비아갈라웨딩</p>
+        <p class="addr">대구광역시 동구 동촌로 87 (검사동)<br>2026년 12월 3일 목요일 오후 1시</p>
+        <div class="btns">
+          <a class="btn fill" id="naver" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="btn line" id="kakao" target="_blank" rel="noopener">카카오맵</a>
+          <button class="btn line" id="copyAddr" type="button">주소 복사</button>
+        </div>
+        <p class="copied" id="copied" role="status" aria-live="polite"></p>
+      </div>
+      <p style="color:#6b645d">지도 버튼을 누르면 지도 앱(또는 웹)에서 길찾기를 이용하실 수 있습니다.</p>
+    </div>
+    <div class="transit">
+      <div class="tcard">
+        <h3>지하철</h3>
+        <p><b>1호선 동촌역</b> 1번·4번 출구</p>
+      </div>
+      <div class="tcard">
+        <h3>버스</h3>
+        <p><b>일반</b> 동구1, 동구1-1, 동구3, 618, 805, 808, 836, 980<br><b>좌석</b> 719</p>
+      </div>
+      <div class="tcard">
+        <h3>자가용</h3>
+        <p>내비게이션에 <b>대구 동구 동촌로 87</b> 입력<br>건물 주차장을 이용하실 수 있습니다. 주차가 붐빌 수 있으니 대중교통 이용을 권해 드립니다.</p>
+      </div>
+    </div>
+    <p class="tnote">버스 노선과 주차 상황은 변동될 수 있으니 출발 전 지도 앱에서 한 번 더 확인해 주세요.</p>
+  </div>
+</section>
+
+<!-- 6. 연락처 -->
+<section id="contact">
+  <div class="wrap rv">
+    <p class="eyebrow">CONTACT</p>
+    <h2>연락처</h2>
+    <div class="cards two">
+      <div class="card">
+        <h3>신랑 현수</h3>
+        <p class="sub">000-000-2222</p>
+        <div class="btns">
+          <a class="btn fill" href="tel:000-000-2222">전화하기</a>
+          <a class="btn line" href="sms:000-000-2222">문자 보내기</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>신부 현아</h3>
+        <p class="sub">000-000-1111</p>
+        <div class="btns">
+          <a class="btn fill" href="tel:000-000-1111">전화하기</a>
+          <a class="btn line" href="sms:000-000-1111">문자 보내기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 캘린더 저장 -->
+<section id="calendar">
+  <div class="wrap rv">
+    <p class="eyebrow">SAVE THE DATE</p>
+    <h2>일정 저장</h2>
+    <div class="cal">
+      <div class="mini" id="mini" aria-label="2026년 12월 달력, 3일 표시"></div>
+      <div class="info">
+        <p>2026년 12월 3일 목요일 오후 1시<br>노비아갈라웨딩 · 대구 동구</p>
+        <div class="btns">
+          <button class="btn fill" id="ics" type="button">일정 파일 저장 (.ics)</button>
+          <a class="btn line" id="gcal" target="_blank" rel="noopener">구글 캘린더에 추가</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 공유 -->
+<section id="share">
+  <div class="wrap rv">
+    <p class="eyebrow">SHARE</p>
+    <h2>청첩장 공유하기</h2>
+    <div class="share">
+      <div class="qr" id="qr" role="img" aria-label="청첩장 링크 QR 코드"></div>
+      <div class="info">
+        <p>스마트폰 카메라로 QR 코드를 비추면<br>이 청첩장이 바로 열립니다.</p>
+        <span class="url" id="shareUrl"></span>
+        <div class="btns">
+          <button class="btn fill" id="copyLink" type="button">링크 복사</button>
+        </div>
+        <p class="copied" id="copiedLink" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="serif">현수 ♥ 현아</p>
+  <p>소중한 발걸음에 감사드립니다.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+(function () {
+  /* ---------- 설정 ---------- */
+  var HERO_PHOTO = 'image/01.png';
+  var ADDRESS = '대구광역시 동구 동촌로 87';
+  var PLACE = '노비아갈라웨딩 ' + ADDRESS;
+  var PHOTOS = ['01','02','03','04','05','06','07'].map(function (n) { return 'image/' + n + '.png'; });
+  var ALTS = ['신랑 현수', '신부 현아', '두 사람이 손을 잡고 서 있는 모습', '두 사람의 가까운 얼굴', '정면을 바라보는 두 사람', '서로를 바라보며 걷는 두 사람', '맞잡은 두 손과 반지'];
+  var SLIDES = [
+    ['Video image/카페 창가의 카푸치노 미소.png', '처음 마주 앉던 날, 커피보다 따뜻했던 미소'],
+    ['Video image/분식집에서 나눈 따뜻한 눈맞춤-2.png', '소박한 한 끼에도 마음이 가득 찼어요'],
+    ['Video image/주말 아침, 토스트와 딸기 미소-3.png', '함께 맞이한 주말 아침의 작은 행복'],
+    ['Video image/기차 창가의 커플과 여행 지도-4.png', '같은 곳을 바라보며 떠난 여행'],
+    ['Video image/제주 바닷가 바람 속 커플 셀카-5.png', '바람 속에서도 서로의 곁을 지켰어요'],
+    ['Video image/은행나무 아래 손잡고 걷는 가을-6.png', '이제 손을 잡고 평생을 걸어가려 합니다']
+  ];
+  var SEC = 3; /* 장면당 3초 x 6장 = 18초 */
+
+  document.getElementById('heroImg').src = HERO_PHOTO;
+
+  /* ---------- 등장 효과 ---------- */
+  var rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .12 });
+    rv.forEach(function (el) { io.observe(el); });
+  } else { rv.forEach(function (el) { el.classList.add('in'); }); }
+
+  /* ---------- 갤러리 + 확대 ---------- */
+  var gal = document.getElementById('gal'), cur = 0;
+  PHOTOS.forEach(function (src, i) {
+    var b = document.createElement('button');
+    b.className = 'thumb'; b.type = 'button'; b.setAttribute('aria-label', ALTS[i] + ' 크게 보기');
+    var im = document.createElement('img'); im.src = encodeURI(src); im.alt = ALTS[i]; im.loading = 'lazy';
+    b.appendChild(im); b.addEventListener('click', function () { openLb(i); }); gal.appendChild(b);
+  });
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbNo = document.getElementById('lbNo'), lastFocus;
+  function show(i) { cur = (i + PHOTOS.length) % PHOTOS.length; lbImg.src = encodeURI(PHOTOS[cur]); lbImg.alt = ALTS[cur]; lbNo.textContent = (cur + 1) + ' / ' + PHOTOS.length; }
+  function openLb(i) { lastFocus = document.activeElement; show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('lbX').focus(); }
+  function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+  document.getElementById('lbX').onclick = closeLb;
+  document.getElementById('lbP').onclick = function () { show(cur - 1); };
+  document.getElementById('lbN').onclick = function () { show(cur + 1); };
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb(); else if (e.key === 'ArrowLeft') show(cur - 1); else if (e.key === 'ArrowRight') show(cur + 1);
+  });
+  var sx = null;
+  lb.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); sx = null;
+  });
+
+  /* ---------- 동영상(슬라이드쇼) ---------- */
+  var stage = document.getElementById('stage'), cap = document.getElementById('cap'), prog = document.getElementById('prog');
+  var playBig = document.getElementById('playBig'), toggle = document.getElementById('toggle'), mute = document.getElementById('mute'), bgm = document.getElementById('bgm');
+  var imgs = SLIDES.map(function (s, i) {
+    var im = document.createElement('img'); im.src = encodeURI(s[0]); im.alt = s[1]; im.loading = 'lazy';
+    if (i === 0) im.classList.add('on');
+    stage.insertBefore(im, cap); return im;
+  });
+  var t = 0, timer = null, running = false, total = SLIDES.length * SEC;
+  function render() {
+    var idx = Math.min(SLIDES.length - 1, Math.floor(t / SEC));
+    imgs.forEach(function (im, i) { im.classList.toggle('on', i === idx); });
+    cap.textContent = SLIDES[idx][1];
+    prog.style.width = Math.min(100, t / total * 100) + '%';
+  }
+  function tick() {
+    t += .1;
+    if (t >= total) { finish(); return; }
+    render();
+  }
+  function start() {
+    running = true; playBig.hidden = true; toggle.hidden = false; mute.hidden = false; toggle.textContent = '일시정지';
+    var p = bgm.play(); if (p && p.catch) p.catch(function () {});
+    render(); clearInterval(timer); timer = setInterval(tick, 100);
+  }
+  function pause() { running = false; clearInterval(timer); bgm.pause(); toggle.textContent = '이어서 재생'; }
+  function finish() {
+    clearInterval(timer); running = false; bgm.pause(); bgm.currentTime = 0; t = 0;
+    imgs.forEach(function (im, i) { im.classList.toggle('on', i === 0); });
+    prog.style.width = '100%'; cap.textContent = '다시 보려면 재생 버튼을 눌러 주세요';
+    playBig.hidden = false; playBig.textContent = '↻'; playBig.setAttribute('aria-label', '영상 다시 재생');
+    toggle.hidden = true; mute.hidden = true;
+  }
+  playBig.addEventListener('click', function () { t = 0; bgm.currentTime = 0; start(); });
+  toggle.addEventListener('click', function () { if (running) pause(); else { var p = bgm.play(); if (p && p.catch) p.catch(function () {}); running = true; toggle.textContent = '일시정지'; timer = setInterval(tick, 100); } });
+  mute.addEventListener('click', function () { bgm.muted = !bgm.muted; mute.textContent = bgm.muted ? '음악 켜기' : '음악 끄기'; });
+
+  /* ---------- 공유 (QR 코드, 링크 복사) ---------- */
+  var SHARE_URL = 'https://claude.ai/artifact/LpwjwdCNdAz2D7CrBBu4pM';
+  document.getElementById('shareUrl').textContent = SHARE_URL;
+  try {
+    if (typeof qrcode === 'function') {
+      var qr = qrcode(0, 'M'); qr.addData(SHARE_URL); qr.make();
+      document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+    } else { document.getElementById('qr').textContent = 'QR 코드를 불러오지 못했습니다'; }
+  } catch (e) { document.getElementById('qr').textContent = 'QR 코드를 만들지 못했습니다'; }
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var msg = document.getElementById('copiedLink');
+    function ok() { msg.textContent = '링크가 복사되었습니다.'; }
+    function fail() { msg.textContent = '복사하지 못했습니다. 위 주소를 길게 눌러 복사해 주세요.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(SHARE_URL).then(ok, fail); else fail();
+  });
+
+  /* ---------- 지도 링크 ---------- */
+  var q = encodeURIComponent(PLACE);
+  document.getElementById('naver').href = 'https://map.naver.com/p/search/' + q;
+  document.getElementById('kakao').href = 'https://map.kakao.com/?q=' + q;
+  document.getElementById('copyAddr').addEventListener('click', function () {
+    var msg = document.getElementById('copied');
+    function ok() { msg.textContent = '주소가 복사되었습니다.'; }
+    function fail() { msg.textContent = '복사하지 못했습니다. 주소를 길게 눌러 복사해 주세요.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(ADDRESS).then(ok, fail); else fail();
+  });
+
+  /* ---------- 캘린더 ---------- */
+  var title = '현수 ♥ 현아 결혼식', loc = '노비아갈라웨딩 (' + ADDRESS + ')';
+  document.getElementById('gcal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(title) +
+    '&dates=20261203T130000/20261203T140000&ctz=Asia/Seoul&location=' + encodeURIComponent(loc) + '&details=' + encodeURIComponent('결혼식에 와 주셔서 감사합니다.');
+  document.getElementById('ics').addEventListener('click', function () {
+    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//wedding//KO', 'BEGIN:VEVENT', 'UID:wedding-20261203@invitation',
+      'DTSTAMP:20261201T000000Z', 'DTSTART;TZID=Asia/Seoul:20261203T130000', 'DTEND;TZID=Asia/Seoul:20261203T140000',
+      'SUMMARY:' + title, 'LOCATION:' + loc, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+    a.download = 'wedding-2026-12-03.ics'; document.body.appendChild(a); a.click(); a.remove();
+  });
+  var mini = document.getElementById('mini'), h = '<div class="t">2026년 12월</div><div class="g">';
+  ['일','월','화','수','목','금','토'].forEach(function (d) { h += '<b>' + d + '</b>'; });
+  for (var i = 0; i < new Date(2026, 11, 1).getDay(); i++) h += '<span></span>';
+  for (var d = 1; d <= 31; d++) h += '<span' + (d === 3 ? ' class="d"' : '') + '>' + d + '</span>';
+  mini.innerHTML = h + '</div>';
+})();
+</script>
+</body>
+</html>
